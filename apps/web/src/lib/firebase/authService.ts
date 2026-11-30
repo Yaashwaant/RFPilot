@@ -22,7 +22,7 @@ export interface AuthSession {
 }
 
 /**
- * Exchanges a Firebase user ID token for an RFPilot application session token.
+ * Exchanges a Firebase user ID token for an rfpBUDDY application session token.
  */
 async function exchangeFirebaseToken(user: User): Promise<AuthSession> {
   const idToken = await user.getIdToken(true);
@@ -37,7 +37,7 @@ async function exchangeFirebaseToken(user: User): Promise<AuthSession> {
     try {
       const errData = await res.json();
       errMsg = errData?.detail?.error?.message || errData?.detail || errMsg;
-    } catch {}
+    } catch { }
     throw new Error(errMsg);
   }
 
@@ -81,7 +81,7 @@ export async function signUpWithEmail(
   if (displayName) {
     try {
       await updateProfile(result.user, { displayName });
-    } catch {}
+    } catch { }
   }
   return await exchangeFirebaseToken(result.user);
 }
@@ -105,7 +105,7 @@ export async function signOutUser(): Promise<void> {
   try {
     const { auth } = await getFirebaseAuth();
     await fbSignOut(auth);
-  } catch {}
+  } catch { }
   if (typeof window !== "undefined") {
     localStorage.removeItem("proposal_assistant_token");
     localStorage.removeItem("proposal_assistant_user");

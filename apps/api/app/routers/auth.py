@@ -290,7 +290,7 @@ async def firebase_auth_endpoint(
         await db.commit()
         await db.refresh(user)
 
-    # Issue full RFPilot access token
+    # Issue full rfpBUDDY access token
     token = create_access_token(
         data={"sub": str(user.id), "workspace_id": str(user.workspace_id), "email": user.email},
         expires_delta=timedelta(days=7),

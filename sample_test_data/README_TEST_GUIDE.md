@@ -1,6 +1,6 @@
-# RFPilot – End-to-End Test Guide
+# rfpBUDDY – End-to-End Test Guide
 
-This folder contains a complete suite of realistic sample documents and Excel workbooks to test the full lifecycle of **RFPilot**: Knowledge Ingestion (Mem0), Connectors, and Automated RFP Spreadsheet Generation.
+This folder contains a complete suite of realistic sample documents and Excel workbooks to test the full lifecycle of **rfpBUDDY**: Knowledge Ingestion (Mem0), Connectors, and Automated RFP Spreadsheet Generation.
 
 ---
 
@@ -23,11 +23,11 @@ This folder contains a complete suite of realistic sample documents and Excel wo
 2. **Option A (Document Upload):**
    - Click the **Document Collateral** tab.
    - Drag and drop or upload `ApexFlow_Security_and_Architecture_Whitepaper.pdf`.
-   - RFPilot extracts the text via `pypdf`, splits it into passages, and commits them to **Mem0**.
+   - rfpBUDDY extracts the text via `pypdf`, splits it into passages, and commits them to **Mem0**.
 3. **Option B (Past RFP Workbook Connector):**
    - Click the **Connectors** tab.
    - In the **Upload Past RFP Workbook** card, drop `Past_Completed_RFP_ApexFlow_2025.xlsx`.
-   - RFPilot auto-detects the question and approved response columns and ingests all Q&A pairs into **Mem0**.
+   - rfpBUDDY auto-detects the question and approved response columns and ingests all Q&A pairs into **Mem0**.
 4. Check the **Mem0 Institutional Memory** tab:
    - Notice the newly indexed facts from ApexFlow! You can type queries like `"retention"` or `"SSO"` to verify instant semantic search.
 
@@ -49,8 +49,8 @@ This folder contains a complete suite of realistic sample documents and Excel wo
    - **Step 1:** Select target cell (already auto-selected).
    - **Step 2:** Select the question prompt (auto-detected).
    - Click **Generate Answer**.
-4. Watch RFPilot query **Mem0**, retrieve the exact grounded clauses from `ApexFlow_Security_and_Architecture_Whitepaper.pdf`, and write a concise, professional 3-4 sentence enterprise response!
-5. Click **Accept Answer** — RFPilot updates the spreadsheet and reinforces Mem0 continuous learning.
+4. Watch rfpBUDDY query **Mem0**, retrieve the exact grounded clauses from `ApexFlow_Security_and_Architecture_Whitepaper.pdf`, and write a concise, professional 3-4 sentence enterprise response!
+5. Click **Accept Answer** — rfpBUDDY updates the spreadsheet and reinforces Mem0 continuous learning.
 
 ---
 

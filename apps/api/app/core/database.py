@@ -36,9 +36,9 @@ def _is_port_open(host: str, port: int, timeout_sec: float = 0.25) -> bool:
 
 def _build_sqlite_engine():
     """Builds an embedded SQLite async engine."""
-    sqlite_dir = Path("/tmp/rfpilot_data")
+    sqlite_dir = Path("/tmp/rfpBUDDY_data")
     sqlite_dir.mkdir(parents=True, exist_ok=True)
-    sqlite_url = f"sqlite+aiosqlite:///{sqlite_dir}/rfpilot.db"
+    sqlite_url = f"sqlite+aiosqlite:///{sqlite_dir}/rfpBUDDY.db"
     eng = create_async_engine(
         sqlite_url,
         echo=settings.DEBUG,

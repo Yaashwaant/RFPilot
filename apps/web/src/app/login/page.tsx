@@ -99,7 +99,7 @@ export default function LoginPage() {
           <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-gradient-to-tr from-blue-600 to-indigo-600 shadow-xl shadow-blue-500/20 text-white mb-4">
             <FileSpreadsheet className="w-8 h-8" />
           </div>
-          <h1 className="text-2xl font-bold text-white tracking-tight">RFPilot</h1>
+          <h1 className="text-2xl font-bold text-white tracking-tight">rfpBUDDY</h1>
           <p className="text-sm text-slate-400 mt-1">
             Autonomous Proposal & Security Questionnaire Assistant
           </p>
@@ -115,11 +115,10 @@ export default function LoginPage() {
                 setMode("signin");
                 setError(null);
               }}
-              className={`flex-1 py-2 text-xs font-semibold rounded-lg transition-all cursor-pointer ${
-                mode === "signin"
+              className={`flex-1 py-2 text-xs font-semibold rounded-lg transition-all cursor-pointer ${mode === "signin"
                   ? "bg-blue-600 text-white shadow-sm"
                   : "text-slate-400 hover:text-slate-200"
-              }`}
+                }`}
             >
               Sign In
             </button>
@@ -129,11 +128,10 @@ export default function LoginPage() {
                 setMode("signup");
                 setError(null);
               }}
-              className={`flex-1 py-2 text-xs font-semibold rounded-lg transition-all cursor-pointer ${
-                mode === "signup"
+              className={`flex-1 py-2 text-xs font-semibold rounded-lg transition-all cursor-pointer ${mode === "signup"
                   ? "bg-blue-600 text-white shadow-sm"
                   : "text-slate-400 hover:text-slate-200"
-              }`}
+                }`}
             >
               Create Account
             </button>

@@ -42,6 +42,20 @@ export default function ProjectsPage() {
   };
 
   useEffect(() => {
+    if (typeof window !== "undefined" && window.location.hash.includes("token=")) {
+      const hashParams = new URLSearchParams(window.location.hash.slice(1));
+      const handoffToken = hashParams.get("token");
+      const handoffUser = hashParams.get("user");
+      if (handoffToken) {
+        localStorage.setItem("proposal_assistant_token", handoffToken);
+        document.cookie = `proposal_assistant_token=${encodeURIComponent(handoffToken)}; path=/; max-age=2592000; SameSite=Lax`;
+        if (handoffUser) {
+          localStorage.setItem("proposal_assistant_user", handoffUser);
+        }
+        window.history.replaceState(null, "", window.location.pathname);
+      }
+    }
+
     const token = typeof window !== "undefined" ? localStorage.getItem("proposal_assistant_token") : null;
     if (!token) {
       router.replace("/login");

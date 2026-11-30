@@ -1,0 +1,51 @@
+import React from "react";
+import Link from "next/link";
+
+export function Footer() {
+  return (
+    <footer className="relative z-10 border-t border-white/[0.08] bg-[#050507]/95 px-4 py-14 sm:px-6">
+      <div className="mx-auto grid max-w-6xl gap-10 md:grid-cols-12">
+        <div className="md:col-span-5">
+          <span className="text-lg font-extrabold tracking-tight text-white">
+            rfpBUDDY
+          </span>
+          <p className="mt-2 max-w-sm text-xs leading-relaxed text-zinc-400">
+            The AI proposal assistant built for proposal, security, and
+            state &amp; local government responders. Grounded in your record —
+            never fabricated.
+          </p>
+          <p className="mt-4 text-xs text-zinc-600">
+            © {new Date().getFullYear()} rfpBUDDY. All rights reserved.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-3 gap-6 text-xs md:col-span-7">
+          <div>
+            <p className="font-semibold text-white">Product</p>
+            <ul className="mt-3 space-y-2 text-zinc-400">
+              <li><a href="#workflow" className="hover:text-white">How it works</a></li>
+              <li><a href="#differentiator" className="hover:text-white">Honesty guardrail</a></li>
+              <li><a href="#knowledge-base" className="hover:text-white">Knowledge base</a></li>
+              <li><a href="#pricing" className="hover:text-white">Pricing &amp; Pilot</a></li>
+            </ul>
+          </div>
+          <div>
+            <p className="font-semibold text-white">Tools</p>
+            <ul className="mt-3 space-y-2 text-zinc-400">
+              <li><a href="#roi" className="hover:text-white">ROI calculator</a></li>
+              <li><a href="#features" className="hover:text-white">Capabilities</a></li>
+              <li><a href="#faq" className="hover:text-white">FAQ</a></li>
+            </ul>
+          </div>
+          <div>
+            <p className="font-semibold text-white">Account</p>
+            <ul className="mt-3 space-y-2 text-zinc-400">
+              <li><Link href="/login" className="hover:text-white">Sign in</Link></li>
+              <li><Link href="/signup" className="hover:text-white">Create account</Link></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}

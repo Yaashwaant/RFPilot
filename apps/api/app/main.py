@@ -30,7 +30,7 @@ async def lifespan(app: FastAPI):
         await asyncio.wait_for(init_tables(), timeout=4.0)
         print("✅ Database tables verified/initialized", flush=True)
     except Exception as e:
-        print(f"⚠️ Database initialization note: {e}. Ensuring tables via SQLite...", flush=True)
+        print(f"⚠️ Database initialization note: {e}. Ensuring trables via SQLite...", flush=True)
         try:
             from app.core.database import _build_sqlite_engine
             import app.core.database as db_mod

@@ -32,7 +32,7 @@ async def _score_single_candidate_jev(
     headers = {
         "Authorization": f"Bearer {api_key.strip()}",
         "HTTP-Referer": "http://localhost:3000",
-        "X-Title": "RFPilot",
+        "X-Title": "rfpBUDDY",
         "Content-Type": "application/json",
     }
 

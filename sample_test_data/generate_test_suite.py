@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
-Generates comprehensive sample test documents and RFP Excel workbooks for testing RFPilot:
+Generates comprehensive sample test documents and RFP Excel workbooks for testing rfpBUDDY:
 1. ApexFlow_Security_and_Architecture_Whitepaper.pdf (Multi-page PDF for Knowledge upload)
 2. ApexFlow_Security_and_Architecture_Whitepaper.txt (Text file for Knowledge upload)
 3. ApexFlow_Enterprise_Trust_Center.md (Markdown document for Knowledge upload)
-4. RFP_Evaluation_Worksheet_Blank.xlsx (The RFP questionnaire to upload to a Project and have RFPilot fill out)
+4. RFP_Evaluation_Worksheet_Blank.xlsx (The RFP questionnaire to upload to a Project and have rfpBUDDY fill out)
 5. Past_Completed_RFP_ApexFlow_2025.xlsx (Past completed RFP with answers to test Connector / Mem0 ingestion)
 """
 

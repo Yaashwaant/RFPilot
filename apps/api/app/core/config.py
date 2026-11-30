@@ -50,7 +50,7 @@ class Settings(BaseSettings):
     OPENROUTER_JEV_MODEL: str = "typesafe/jev-router"
     OPENROUTER_LLM_MODEL: str = "deepseek/deepseek-v4.1-flash-1017"
     OPENROUTER_SITE_URL: str = "http://localhost:3000"
-    OPENROUTER_APP_NAME: str = "RFPilot"
+    OPENROUTER_APP_NAME: str = "rfpBUDDY"
 
     # ─── Mem0 Memory Layer ────────────────────────────
     MEM0_API_KEY: str = ""

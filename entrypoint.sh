@@ -2,14 +2,14 @@
 set -e
 
 echo "===================================================="
-echo "🚀 Starting RFPilot (Proposal Assistant) Full-Stack"
+echo "🚀 Starting rfpBUDDY (Proposal Assistant) Full-Stack"
 echo "   Node.js: $(node -v)"
 echo "   Python:  $(python3 --version)"
 echo "===================================================="
 
 # Ensure directories for SQLite data and file storage
-mkdir -p /tmp/rfpilot_data/uploads
-chmod -R 777 /tmp/rfpilot_data
+mkdir -p /tmp/rfpBUDDY_data/uploads
+chmod -R 777 /tmp/rfpBUDDY_data
 
 # Function to run FastAPI under an auto-restarting supervisor
 start_fastapi() {
