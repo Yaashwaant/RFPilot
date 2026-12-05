@@ -13,6 +13,7 @@ import { PricingSection } from "@/components/PricingSection";
 import { FaqSection } from "@/components/FaqSection";
 import { Footer } from "@/components/Footer";
 import { AuthModal } from "@/components/AuthModal";
+import { CookieNotice } from "@/components/CookieNotice";
 import {
   type AuthSession,
   buildProductLaunchUrl,
@@ -70,6 +71,8 @@ export default function LandingPage() {
       </main>
 
       <Footer />
+
+      <CookieNotice />
 
       <AuthModal
         open={authOpen}

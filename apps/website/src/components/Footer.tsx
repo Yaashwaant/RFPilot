@@ -7,7 +7,7 @@ export function Footer() {
       <div className="mx-auto grid max-w-6xl gap-10 md:grid-cols-12">
         <div className="md:col-span-5">
           <span className="text-lg font-extrabold tracking-tight text-white">
-            rfpASTRA
+            rfpCOPILOT
           </span>
           <p className="mt-2 max-w-sm text-xs leading-relaxed text-zinc-400">
             The AI proposal assistant built for proposal, security, and
@@ -15,7 +15,7 @@ export function Footer() {
             never fabricated.
           </p>
           <p className="mt-4 text-xs text-zinc-600">
-            © {new Date().getFullYear()} rfpASTRA. All rights reserved.
+            © {new Date().getFullYear()} rfpCOPILOT. All rights reserved.
           </p>
         </div>
 
@@ -38,8 +38,11 @@ export function Footer() {
             </ul>
           </div>
           <div>
-            <p className="font-semibold text-white">Account</p>
+            <p className="font-semibold text-white">Compliance &amp; Account</p>
             <ul className="mt-3 space-y-2 text-zinc-400">
+              <li><Link href="/security" className="hover:text-white">Security &amp; SOC 2 Controls</Link></li>
+              <li><Link href="/privacy" className="hover:text-white">Privacy Notice (GDPR &amp; DPDP)</Link></li>
+              <li><Link href="/terms" className="hover:text-white">Terms of Service</Link></li>
               <li><Link href="/login" className="hover:text-white">Sign in</Link></li>
               <li><Link href="/signup" className="hover:text-white">Create account</Link></li>
             </ul>

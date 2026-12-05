@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "rfpASTRA — Answer Every RFP In-Situ",
+  title: "rfpCOPILOT — Answer Every RFP In-Situ",
   description:
     "Autonomous AI proposal & security questionnaire assistant. Embed real Excel spreadsheets, retrieve grounded citations, and fill cells with 100% formatting fidelity.",
 };

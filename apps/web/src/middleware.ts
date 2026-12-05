@@ -15,7 +15,9 @@ export function middleware(request: NextRequest) {
 
   // Protected application routes
   const isProtectedRoute =
-    pathname.startsWith("/projects") || pathname.startsWith("/knowledge");
+    pathname.startsWith("/projects") ||
+    pathname.startsWith("/knowledge") ||
+    pathname.startsWith("/privacy-settings");
 
   if (!token && isProtectedRoute) {
     return NextResponse.redirect(new URL("/login", request.url));
@@ -35,5 +37,6 @@ export const config = {
     "/login",
     "/projects/:path*",
     "/knowledge/:path*",
+    "/privacy-settings/:path*",
   ],
 };

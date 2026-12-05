@@ -84,6 +84,25 @@ class StorageService:
             return file_path.read_bytes()
         raise FileNotFoundError(f"Storage key '{key}' not found.")
 
+    def delete_prefix(self, prefix: str) -> int:
+        """Delete all stored objects matching a workspace prefix (GDPR/DPDP erasure)."""
+        deleted = 0
+        if self.minio_available:
+            try:
+                objects = self.client.list_objects(self.bucket, prefix=prefix, recursive=True)
+                for obj in objects:
+                    self.client.remove_object(self.bucket, obj.object_name)
+                    deleted += 1
+            except Exception:
+                pass
+
+        import shutil
+        local_dir = LOCAL_STORAGE_DIR / prefix
+        if local_dir.exists() and local_dir.is_dir():
+            shutil.rmtree(local_dir, ignore_errors=True)
+            deleted += 1
+        return deleted
+
     def get_presigned_download_url(
         self,
         key: str,

@@ -34,7 +34,7 @@ const SAMPLE_PROMPTS = [
     id: "excel",
     label: "Excel Fidelity",
     icon: FileSpreadsheet,
-    question: "How does rfpASTRA preserve formulas and merged cells in .xlsx files?",
+    question: "How does rfpCOPILOT preserve formulas and merged cells in .xlsx files?",
     answer:
       "Answers are written directly inside the live spreadsheet editor. Existing formulas, conditional formatting, row heights, and merged cell ranges remain intact when you export.",
     source: "Product_Capabilities_Guide.pdf · Section 2 · 96% match",
@@ -45,7 +45,7 @@ const SAMPLE_PROMPTS = [
     icon: BookOpen,
     question: "What happens if our knowledge base lacks an answer to an RFP question?",
     answer:
-      "If retrieval falls below the relevance threshold, rfpASTRA triggers a NO_SOURCE gap flag instead of guessing—routing the cell to your SME for review.",
+      "If retrieval falls below the relevance threshold, rfpCOPILOT triggers a NO_SOURCE gap flag instead of guessing—routing the cell to your SME for review.",
     source: "Verification_Workflow_Guide.pdf · Page 3 · 99% match",
   },
 ];
@@ -122,7 +122,7 @@ export function HeroSection({ onOpenAuth, onQuickDemo }: HeroSectionProps) {
           <div className="mx-auto flex max-w-2xl flex-col items-center text-center">
             {/* Live Pill Badge */}
             <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-white/[0.12] bg-white/[0.04] px-4 py-1.5 text-xs font-medium text-zinc-300">
-              <span className="font-semibold text-[#60a5fa]">rfpASTRA</span>
+              <span className="font-semibold text-[#60a5fa]">rfpCOPILOT</span>
               <span>For proposal, security &amp; government responders</span>
             </div>
 
@@ -267,7 +267,7 @@ export function HeroSection({ onOpenAuth, onQuickDemo }: HeroSectionProps) {
                   <span className="h-2.5 w-2.5 rounded-full bg-amber-400/80" />
                   <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/80" />
                   <span className="ml-2 font-mono text-[11px] text-zinc-400">
-                    rfpASTRA — Live In-Situ Walkthrough
+                    rfpCOPILOT — Live In-Situ Walkthrough
                   </span>
                 </div>
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.04] px-2.5 py-0.5 font-mono text-[10px] text-zinc-300">
@@ -286,7 +286,7 @@ export function HeroSection({ onOpenAuth, onQuickDemo }: HeroSectionProps) {
                   muted
                   playsInline
                   preload="metadata"
-                  aria-label="rfpASTRA live product walkthrough animation"
+                  aria-label="rfpCOPILOT live product walkthrough animation"
                   className="h-full w-full object-cover"
                 />
 

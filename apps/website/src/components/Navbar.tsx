@@ -32,7 +32,7 @@ export function Navbar({ session, onOpenAuth, onLaunchProduct }: NavbarProps) {
             href="/"
             className="text-xl font-extrabold tracking-tight text-white transition-opacity hover:opacity-85"
           >
-            rfpASTRA
+            rfpCOPILOT
           </Link>
 
           <nav className="hidden items-center gap-6 md:flex" aria-label="Main navigation">

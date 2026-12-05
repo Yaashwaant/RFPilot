@@ -2,7 +2,7 @@
 Proposal Assistant – Authentication Router
 Handles user registration, login, JWT token issuance, and current session inspection.
 """
-from datetime import timedelta
+from datetime import datetime, timedelta, timezone
 from typing import Annotated
 
 from fastapi import APIRouter, Depends, HTTPException, status
@@ -13,7 +13,7 @@ from sqlalchemy.orm import selectinload
 from app.core.config import get_settings
 from app.core.dependencies import get_current_user, get_db
 from app.core.security import create_access_token, hash_password, verify_password
-from app.models.models import AppUser, Workspace
+from app.models.models import AppUser, AuditEvent, Workspace
 from app.schemas.auth_dto import (
     CurrentUserResponse,
     FirebaseAuthRequest,
@@ -43,15 +43,26 @@ async def register(data: UserRegister, db: Annotated[AsyncSession, Depends(get_d
     db.add(workspace)
     await db.flush()
 
-    # Create user
+    # Create user with consent timestamp
     user = AppUser(
         workspace_id=workspace.id,
         email=data.email,
         name=data.name,
         role="owner",
         password_hash=hash_password(data.password),
+        consent_accepted_at=datetime.now(timezone.utc),
+        consent_version=settings.CONSENT_POLICY_VERSION,
     )
     db.add(user)
+    await db.flush()
+    db.add(
+        AuditEvent(
+            workspace_id=workspace.id,
+            user_id=user.id,
+            action="USER_REGISTERED",
+            detail={"method": "password", "consent_version": settings.CONSENT_POLICY_VERSION},
+        )
+    )
     await db.commit()
     await db.refresh(user)
 
@@ -281,14 +292,35 @@ async def firebase_auth_endpoint(
             name=name,
             role="owner",
             password_hash=None,
+            consent_accepted_at=datetime.now(timezone.utc),
+            consent_version=settings.CONSENT_POLICY_VERSION,
         )
         db.add(user)
+        await db.flush()
+        db.add(
+            AuditEvent(
+                workspace_id=workspace.id,
+                user_id=user.id,
+                action="USER_REGISTERED",
+                detail={"method": "firebase", "consent_version": settings.CONSENT_POLICY_VERSION},
+            )
+        )
         await db.commit()
         await db.refresh(user)
     elif not user.name and name:
         user.name = name
         await db.commit()
         await db.refresh(user)
+
+    db.add(
+        AuditEvent(
+            workspace_id=user.workspace_id,
+            user_id=user.id,
+            action="USER_LOGIN",
+            detail={"method": "firebase"},
+        )
+    )
+    await db.commit()
 
     # Issue full rfpBUDDY access token
     token = create_access_token(
