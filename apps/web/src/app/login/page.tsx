@@ -99,7 +99,7 @@ export default function LoginPage() {
           <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-gradient-to-tr from-blue-600 to-indigo-600 shadow-xl shadow-blue-500/20 text-white mb-4">
             <FileSpreadsheet className="w-8 h-8" />
           </div>
-          <h1 className="text-2xl font-bold text-white tracking-tight">rfpCOPILOT</h1>
+          <h1 className="text-2xl font-bold text-white tracking-tight">rfp brain</h1>
           <p className="text-sm text-slate-400 mt-1">
             Autonomous Proposal & Security Questionnaire Assistant
           </p>

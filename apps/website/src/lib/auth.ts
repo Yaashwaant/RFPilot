@@ -16,7 +16,7 @@ export interface AuthSession {
   email: string;
 }
 
-const SESSION_KEY = "rfpCOPILOT_website_session";
+const SESSION_KEY = "rfpbrain_website_session";
 const TOKEN_KEY = "proposal_assistant_token";
 const USER_KEY = "proposal_assistant_user";
 

@@ -10,10 +10,10 @@ class Settings(BaseSettings):
     """Application configuration loaded from environment variables."""
 
     # ─── Application ───────────────────────────────────
-    APP_NAME: str = "rfpCOPILOT"
+    APP_NAME: str = "rfp brain"
     ENVIRONMENT: str = "development"
     DEBUG: bool = True
-    CORS_ORIGINS: str = "http://localhost:3000,http://localhost:3001,http://localhost:8080,https://rfpastra.webbrixs.in,https://rfpcopilot.webbrixs.in"
+    CORS_ORIGINS: str = "http://localhost:3000,http://localhost:3001,http://localhost:8080,https://rfpastra.webbrixs.in,https://rfpcopilot.webbrixs.in,https://rfpbrain.webbrixs.in"
 
     # ─── Compliance (SOC 2 / GDPR / DPDP) ──────────────
     DATA_RETENTION_DAYS: int = 365

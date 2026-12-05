@@ -1,5 +1,5 @@
 """
-rfpCOPILOT – Compliance Router (SOC 2 Controls, GDPR Art. 15–20, India DPDP Act 2023)
+rfp brain – Compliance Router (SOC 2 Controls, GDPR Art. 15–20, India DPDP Act 2023)
 Provides Data Subject / Data Principal rights:
 - Consent recording & withdrawal
 - Profile correction
@@ -297,7 +297,7 @@ async def export_user_data(
     return JSONResponse(
         content=payload,
         headers={
-            "Content-Disposition": f'attachment; filename="rfpcopilot-data-export-{current_user.id}.json"'
+            "Content-Disposition": f'attachment; filename="rfpbrain-data-export-{current_user.id}.json"'
         },
     )
 

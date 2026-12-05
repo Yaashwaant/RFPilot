@@ -40,7 +40,7 @@ export function AuthModal({
           role="dialog"
           aria-modal="true"
           aria-label={
-            initialMode === "login" ? "Sign in to rfpCOPILOT" : "Create rfpCOPILOT account"
+            initialMode === "login" ? "Sign in to rfp brain" : "Create rfp brain account"
           }
         >
           <motion.div

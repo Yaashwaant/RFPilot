@@ -11,7 +11,7 @@ export default function TermsPage() {
           className="mb-8 inline-flex items-center gap-2 text-xs font-medium text-zinc-400 hover:text-white"
         >
           <ArrowLeft className="h-3.5 w-3.5" />
-          Back to rfpCOPILOT
+          Back to rfp brain
         </Link>
 
         <h1 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
@@ -23,9 +23,9 @@ export default function TermsPage() {
 
         <div className="mt-8 space-y-6 text-sm leading-relaxed text-zinc-400">
           <p>
-            By creating an rfpCOPILOT workspace, you retain full ownership of all
+            By creating an rfp brain workspace, you retain full ownership of all
             uploaded solicitations, knowledge documents, and generated proposal
-            drafts. rfpCOPILOT processes your content solely to provide the service
+            drafts. rfp brain processes your content solely to provide the service
             to your workspace.
           </p>
           <p>

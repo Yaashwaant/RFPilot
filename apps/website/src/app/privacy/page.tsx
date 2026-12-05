@@ -11,7 +11,7 @@ export default function PrivacyPage() {
           className="mb-8 inline-flex items-center gap-2 text-xs font-medium text-zinc-400 hover:text-white"
         >
           <ArrowLeft className="h-3.5 w-3.5" />
-          Back to rfpCOPILOT
+          Back to rfp brain
         </Link>
 
         <h1 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
@@ -28,7 +28,7 @@ export default function PrivacyPage() {
               1. Data Fiduciary &amp; Purpose Limitation
             </h2>
             <p className="mt-3 text-zinc-400">
-              rfpCOPILOT collects only the personal data necessary to provide your
+              rfp brain collects only the personal data necessary to provide your
               authenticated workspace: your name, work email address, workspace
               membership, and the RFP/knowledge documents you explicitly upload.
               Your documents are chunked and indexed in an isolated per-workspace
@@ -76,7 +76,7 @@ export default function PrivacyPage() {
             </h2>
             <p className="mt-3 text-zinc-400">
               Active workspace records are retained for up to 365 days after
-              inactivity or until you trigger immediate deletion. rfpCOPILOT uses
+              inactivity or until you trigger immediate deletion. rfp brain uses
               only strictly necessary authentication cookies/storage (<code className="text-xs">proposal_assistant_token</code>)
               to keep you signed in and does not deploy third-party advertising trackers.
             </p>

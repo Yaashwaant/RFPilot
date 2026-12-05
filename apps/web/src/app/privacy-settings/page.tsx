@@ -109,7 +109,7 @@ export default function PrivacySettingsPage() {
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = `rfpcopilot-data-export.json`;
+      a.download = `rfpbrain-data-export.json`;
       a.click();
       URL.revokeObjectURL(url);
       setFeedback({ type: "ok", text: "Data export downloaded and logged." });
