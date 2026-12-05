@@ -1,0 +1,16 @@
+{
+  "name": "rfpBRAIN",
+  "short_name": "rfpBRAIN",
+  "description": "Respond to RFPs and Excel security questionnaires in minutes with a grounded company memory layer.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050507",
+  "theme_color": "#050507",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

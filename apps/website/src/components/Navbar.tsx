@@ -18,6 +18,7 @@ const NAV_LINKS = [
   { label: "Knowledge Base", href: "#knowledge-base" },
   { label: "ROI", href: "#roi" },
   { label: "Pricing", href: "#pricing" },
+  { label: "Blog", href: "/blog" },
 ];
 
 export function Navbar({ session, onOpenAuth, onLaunchProduct }: NavbarProps) {

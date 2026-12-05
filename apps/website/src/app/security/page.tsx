@@ -1,6 +1,14 @@
 import React from "react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, ShieldCheck, KeyRound, Database, Activity } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "Security & SOC 2-Aligned Controls",
+  description:
+    "Encryption, multi-tenant workspace isolation, role-based access control, and immutable audit logging in rfpBRAIN.",
+  alternates: { canonical: "/security" },
+};
 
 export default function SecurityPage() {
   return (

@@ -30,8 +30,9 @@ export function Footer() {
             </ul>
           </div>
           <div>
-            <p className="font-semibold text-white">Tools</p>
+            <p className="font-semibold text-white">Resources</p>
             <ul className="mt-3 space-y-2 text-zinc-400">
+              <li><Link href="/blog" className="hover:text-white">Blog</Link></li>
               <li><a href="#roi" className="hover:text-white">ROI calculator</a></li>
               <li><a href="#features" className="hover:text-white">Capabilities</a></li>
               <li><a href="#faq" className="hover:text-white">FAQ</a></li>

@@ -1,0 +1,16 @@
+# rfpBRAIN
+
+> rfpBRAIN is an AI proposal and Excel security questionnaire assistant backed by an isolated company memory layer. Every drafted response cites your verified source documents or flags a gap (`NO_SOURCE`) instead of guessing.
+
+## Key Pages
+- [Home](https://rfpbrain.webbrixs.in/)
+- [Blog](https://rfpbrain.webbrixs.in/blog)
+- [Security & SOC 2 Controls](https://rfpbrain.webbrixs.in/security)
+- [Privacy Notice (GDPR & DPDP)](https://rfpbrain.webbrixs.in/privacy)
+- [Terms of Service](https://rfpbrain.webbrixs.in/terms)
+
+## Core Capabilities
+- In-situ Excel (.xlsx) drafting that preserves formulas, merged cells, and formatting.
+- Hybrid semantic + keyword retrieval from your company knowledge base.
+- Explicit `NO_SOURCE` gap flagging when evidence is missing.
+- SOC 2-aligned security controls, EU GDPR rights (access, export, correction, erasure), and India DPDP Act 2023 compliance.

@@ -1,6 +1,14 @@
 import React from "react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, Shield, Lock, FileCheck2 } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "Privacy Notice (GDPR & India DPDP Act 2023)",
+  description:
+    "How rfpBRAIN collects, isolates, and protects workspace data under EU GDPR and India DPDP Act 2023.",
+  alternates: { canonical: "/privacy" },
+};
 
 export default function PrivacyPage() {
   return (
