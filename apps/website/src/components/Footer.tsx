@@ -6,16 +6,23 @@ export function Footer() {
     <footer className="relative z-10 border-t border-white/[0.08] bg-[#050507]/95 px-4 py-14 sm:px-6">
       <div className="mx-auto grid max-w-6xl gap-10 md:grid-cols-12">
         <div className="md:col-span-5">
-          <span className="text-lg font-extrabold tracking-tight text-white">
-            rfpBRAIN
-          </span>
+          <Link href="/" className="inline-flex items-center gap-2.5 text-lg font-extrabold tracking-tight text-white">
+            <img
+              src="/logo.png"
+              alt="rfpBRAIN AI logo"
+              width={28}
+              height={28}
+              className="h-7 w-7 rounded-lg bg-white p-0.5 object-contain"
+            />
+            <span>rfpBRAIN AI</span>
+          </Link>
           <p className="mt-2 max-w-sm text-xs leading-relaxed text-zinc-400">
             The AI proposal assistant built for proposal, security, and
             state &amp; local government responders. Grounded in your record —
             never fabricated.
           </p>
           <p className="mt-4 text-xs text-zinc-600">
-            © {new Date().getFullYear()} rfpBRAIN. All rights reserved.
+            © {new Date().getFullYear()} rfpBRAIN AI. All rights reserved.
           </p>
         </div>
 

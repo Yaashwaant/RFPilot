@@ -63,8 +63,8 @@ export function HeroSection({ onOpenAuth, onQuickDemo }: HeroSectionProps) {
           <div className="mx-auto flex max-w-2xl flex-col items-center text-center">
             {/* Live Pill Badge */}
             <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-white/[0.12] bg-white/[0.04] px-4 py-1.5 text-xs font-medium text-zinc-300">
-              <span className="font-semibold text-[#60a5fa]">rfpBRAIN</span>
-              <span>For proposal, security &amp; government responders</span>
+              <span className="font-semibold text-[#60a5fa]">rfpBRAIN AI</span>
+              <span>AI platform that answers your RFP inquiries</span>
             </div>
 
             {/* Hero Display Headline */}
@@ -74,8 +74,7 @@ export function HeroSection({ onOpenAuth, onQuickDemo }: HeroSectionProps) {
 
             {/* Concise 2-line Subtitle */}
             <p className="mt-5 max-w-xl text-base leading-relaxed text-zinc-400 sm:text-lg">
-              Every answer is backed by a memory layer holding your company
-              knowledge.
+              AI generates cited answers directly from your company existing knowledge base.
             </p>
 
             {/* Primary & Secondary Action Row */}
@@ -100,7 +99,7 @@ export function HeroSection({ onOpenAuth, onQuickDemo }: HeroSectionProps) {
 
             {/* Trust Pillars */}
             <p className="mt-4 text-xs text-zinc-500">
-              Free pilot · Every answer cites its source or flags a gap · Your Excel stays intact · Your data stays yours
+              Free pilot · You choose which questions AI answers &amp; in what sequence · Excel formatting stays intact · Your data stays yours
             </p>
           </div>
 
@@ -130,7 +129,7 @@ export function HeroSection({ onOpenAuth, onQuickDemo }: HeroSectionProps) {
                   <span className="h-2.5 w-2.5 rounded-full bg-amber-400/80" />
                   <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/80" />
                   <span className="ml-2 font-mono text-[11px] text-zinc-400">
-                    rfpBRAIN— Live In-Situ Walkthrough
+                    rfpBRAIN AI— Live In-Situ Walkthrough
                   </span>
                 </div>
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.04] px-2.5 py-0.5 font-mono text-[10px] text-zinc-300">
@@ -149,7 +148,7 @@ export function HeroSection({ onOpenAuth, onQuickDemo }: HeroSectionProps) {
                   muted
                   playsInline
                   preload="metadata"
-                  aria-label="rfpBRAINlive product walkthrough animation"
+                  aria-label="rfpBRAIN AIlive product walkthrough animation"
                   className="h-full w-full object-cover"
                 />
 
@@ -204,9 +203,9 @@ export function HeroSection({ onOpenAuth, onQuickDemo }: HeroSectionProps) {
             </div>
             <div className="rounded-xl border border-white/[0.06] bg-white/[0.02] p-4">
               <p className="text-2xl font-bold tracking-tight text-white">Cited</p>
-              <p className="mt-1 text-xs font-medium text-[#f08a4b]">every draft traced</p>
+              <p className="mt-1 text-xs font-medium text-[#f08a4b]">AI-drafted from memory</p>
               <p className="mt-1 text-[11px] leading-relaxed text-zinc-500">
-                backed by your source files or flagged as a gap
+                generated from your memory layer or flagged as a gap
               </p>
             </div>
             <div className="rounded-xl border border-white/[0.06] bg-white/[0.02] p-4">

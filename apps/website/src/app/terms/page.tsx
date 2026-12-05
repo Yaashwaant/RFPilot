@@ -6,7 +6,7 @@ import { ArrowLeft } from "lucide-react";
 export const metadata: Metadata = {
   title: "Terms of Service",
   description:
-    "Terms of Service for using rfpBRAIN workspaces, RFP drafting, and knowledge base indexing.",
+    "Terms of Service for using rfpBRAIN AI workspaces, RFP drafting, and knowledge base indexing.",
   alternates: { canonical: "/terms" },
 };
 
@@ -19,7 +19,7 @@ export default function TermsPage() {
           className="mb-8 inline-flex items-center gap-2 text-xs font-medium text-zinc-400 hover:text-white"
         >
           <ArrowLeft className="h-3.5 w-3.5" />
-          Back to rfpBRAIN
+          Back to rfpBRAIN AI
         </Link>
 
         <h1 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
@@ -31,9 +31,9 @@ export default function TermsPage() {
 
         <div className="mt-8 space-y-6 text-sm leading-relaxed text-zinc-400">
           <p>
-            By creating an rfpBRAINworkspace, you retain full ownership of all
+            By creating an rfpBRAIN AIworkspace, you retain full ownership of all
             uploaded solicitations, knowledge documents, and generated proposal
-            drafts. rfpBRAINprocesses your content solely to provide the service
+            drafts. rfpBRAIN AIprocesses your content solely to provide the service
             to your workspace.
           </p>
           <p>

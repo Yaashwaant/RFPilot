@@ -96,10 +96,10 @@ export default function LoginPage() {
       <div className="w-full max-w-md relative z-10">
         {/* Brand Header */}
         <div className="text-center mb-8">
-          <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-gradient-to-tr from-blue-600 to-indigo-600 shadow-xl shadow-blue-500/20 text-white mb-4">
-            <FileSpreadsheet className="w-8 h-8" />
+          <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-white p-1.5 shadow-xl shadow-blue-500/20 mb-4">
+            <img src="/logo.png" alt="rfpBRAIN AI logo" className="w-full h-full object-contain" />
           </div>
-          <h1 className="text-2xl font-bold text-white tracking-tight">rfpBRAIN</h1>
+          <h1 className="text-2xl font-bold text-white tracking-tight">rfpBRAIN AI</h1>
           <p className="text-sm text-slate-400 mt-1">
             Autonomous Proposal & Security Questionnaire Assistant
           </p>
@@ -116,8 +116,8 @@ export default function LoginPage() {
                 setError(null);
               }}
               className={`flex-1 py-2 text-xs font-semibold rounded-lg transition-all cursor-pointer ${mode === "signin"
-                  ? "bg-blue-600 text-white shadow-sm"
-                  : "text-slate-400 hover:text-slate-200"
+                ? "bg-blue-600 text-white shadow-sm"
+                : "text-slate-400 hover:text-slate-200"
                 }`}
             >
               Sign In
@@ -129,8 +129,8 @@ export default function LoginPage() {
                 setError(null);
               }}
               className={`flex-1 py-2 text-xs font-semibold rounded-lg transition-all cursor-pointer ${mode === "signup"
-                  ? "bg-blue-600 text-white shadow-sm"
-                  : "text-slate-400 hover:text-slate-200"
+                ? "bg-blue-600 text-white shadow-sm"
+                : "text-slate-400 hover:text-slate-200"
                 }`}
             >
               Create Account

@@ -42,7 +42,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "In-situ cell drafting vs. export-and-pray",
         paragraphs: [
-          "rfpBRAIN takes a different approach: answers are written directly into the live spreadsheet editor cell-by-cell, keeping the original workbook structure intact.",
+          "rfpBRAIN AI takes a different approach: answers are written directly into the live spreadsheet editor cell-by-cell, keeping the original workbook structure intact.",
         ],
         bullets: [
           "Merged cell ranges and column widths remain untouched.",
@@ -76,13 +76,13 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
-        heading: "How threshold-gated retrieval works in rfpBRAIN",
+        heading: "How threshold-gated retrieval works in rfpBRAIN AI",
         paragraphs: [
-          "Before drafting an answer, rfpBRAIN searches your workspace memory layer using both semantic embeddings and exact keyword matching (so ISO controls, SKUs, and compliance IDs are never missed).",
+          "Before drafting an answer, rfpBRAIN AI searches your workspace memory layer using both semantic embeddings and exact keyword matching (so ISO controls, SKUs, and compliance IDs are never missed).",
         ],
         bullets: [
-          "If retrieved passages meet the relevance threshold, rfpBRAIN drafts a concise answer with page-level source citations.",
-          "If your record lacks supporting evidence, rfpBRAIN triggers a NO_SOURCE gap flag instead of inventing capability.",
+          "If retrieved passages meet the relevance threshold, rfpBRAIN AI drafts a concise answer with page-level source citations.",
+          "If your record lacks supporting evidence, rfpBRAIN AI triggers a NO_SOURCE gap flag instead of inventing capability.",
           "Subject-matter experts review only the flagged gaps rather than rereading every row.",
         ],
       },

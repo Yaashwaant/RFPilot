@@ -7,7 +7,7 @@ import { BLOG_POSTS } from "@/lib/blog";
 export const metadata: Metadata = {
   title: "Blog — RFP Automation, Security Questionnaires & Compliance",
   description:
-    "Guides from rfpBRAIN on automating Excel security questionnaires, avoiding AI hallucinations with gap flags, and securing proposal data under GDPR, DPDP, and SOC 2 controls.",
+    "Guides from rfpBRAIN AI on automating Excel security questionnaires, avoiding AI hallucinations with gap flags, and securing proposal data under GDPR, DPDP, and SOC 2 controls.",
   alternates: { canonical: "/blog" },
 };
 
@@ -20,12 +20,12 @@ export default function BlogIndexPage() {
           className="mb-8 inline-flex items-center gap-2 text-xs font-medium text-zinc-400 hover:text-white"
         >
           <ArrowLeft className="h-3.5 w-3.5" />
-          Back to rfpBRAIN
+          Back to rfpBRAIN AI
         </Link>
 
         <header className="mb-12">
           <p className="font-mono text-xs uppercase tracking-widest text-[#f08a4b]">
-            rfpBRAIN Journal
+            rfpBRAIN AI Journal
           </p>
           <h1 className="mt-2 text-3xl font-bold tracking-tight text-white sm:text-5xl">
             Guides for bid, pre-sales &amp; security teams.

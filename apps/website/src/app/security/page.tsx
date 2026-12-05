@@ -6,7 +6,7 @@ import { ArrowLeft, ShieldCheck, KeyRound, Database, Activity } from "lucide-rea
 export const metadata: Metadata = {
   title: "Security & SOC 2-Aligned Controls",
   description:
-    "Encryption, multi-tenant workspace isolation, role-based access control, and immutable audit logging in rfpBRAIN.",
+    "Encryption, multi-tenant workspace isolation, role-based access control, and immutable audit logging in rfpBRAIN AI.",
   alternates: { canonical: "/security" },
 };
 
@@ -19,7 +19,7 @@ export default function SecurityPage() {
           className="mb-8 inline-flex items-center gap-2 text-xs font-medium text-zinc-400 hover:text-white"
         >
           <ArrowLeft className="h-3.5 w-3.5" />
-          Back to rfpBRAIN
+          Back to rfpBRAIN AI
         </Link>
 
         <h1 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">

@@ -1,6 +1,6 @@
-# rfpBRAIN
+# rfpBRAIN AI
 
-> rfpBRAIN is an AI proposal and Excel security questionnaire assistant backed by an isolated company memory layer. Every drafted response cites your verified source documents or flags a gap (`NO_SOURCE`) instead of guessing.
+> rfpBRAIN AI is an AI proposal and Excel security questionnaire assistant backed by an isolated company memory layer. Every drafted response cites your verified source documents or flags a gap (`NO_SOURCE`) instead of guessing.
 
 ## Key Pages
 - [Home](https://rfpbrain.webbrixs.in/)

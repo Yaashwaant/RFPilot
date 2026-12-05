@@ -62,8 +62,8 @@ export default async function BlogArticlePage({
         description: post.description,
         datePublished: post.publishedAt,
         dateModified: post.updatedAt,
-        author: { "@type": "Organization", name: "rfpBRAIN" },
-        publisher: { "@type": "Organization", name: "rfpBRAIN", url: SITE_URL },
+        author: { "@type": "Organization", name: "rfpBRAIN AI" },
+        publisher: { "@type": "Organization", name: "rfpBRAIN AI", url: SITE_URL },
         mainEntityOfPage: `${SITE_URL}/blog/${post.slug}`,
       },
       {
@@ -141,7 +141,7 @@ export default async function BlogArticlePage({
         {/* Bottom Pilot CTA */}
         <div className="mt-14 rounded-2xl border border-white/[0.12] bg-[#0a0a0e] p-7 text-center">
           <h3 className="text-lg font-bold text-white">
-            Try rfpBRAIN on your own solicitation
+            Try rfpBRAIN AI on your own solicitation
           </h3>
           <p className="mt-1.5 text-xs text-zinc-400 sm:text-sm">
             Upload an Excel questionnaire or PDF RFP and review cited drafts in minutes.

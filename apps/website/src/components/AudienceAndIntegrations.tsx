@@ -98,14 +98,14 @@ export function AudienceAndIntegrations() {
         <div className="mx-auto max-w-6xl rounded-3xl border border-white/[0.09] bg-[#09090d]/90 p-7 sm:p-12">
           <div className="max-w-2xl">
             <p className="font-mono text-xs uppercase tracking-widest text-[#fb7185]">
-              Your Knowledge Base
+              Your AI Memory Layer
             </p>
             <h2 className="mt-2 text-3xl font-bold tracking-tight text-white sm:text-4xl">
-              Grounded in your record — wherever it lives.
+              AI answers from your record — wherever it lives.
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-zinc-400 sm:text-base">
               Upload past proposals, security policies, and capability statements
-              directly, or sync from your existing drives.
+              to build an isolated company memory layer that powers every AI answer.
             </p>
           </div>
 

@@ -124,7 +124,7 @@ export function AuthCardContent({
           href={buildProductLaunchUrl(session)}
           className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-blue-600 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-blue-500/20 transition-all hover:bg-blue-500"
         >
-          <span>Open rfpBRAINWorkspace</span>
+          <span>Open rfpBRAIN AIWorkspace</span>
           <ArrowRight className="h-4 w-4" />
         </a>
 
@@ -146,10 +146,16 @@ export function AuthCardContent({
     <div>
       {/* Brand Header */}
       <div className="mb-6 text-center">
-        <div className="mb-3 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-tr from-blue-600 to-indigo-600 text-white shadow-xl shadow-blue-500/20">
-          <FileSpreadsheet className="h-6 w-6" />
+        <div className="mb-3 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-white p-1.5 shadow-xl shadow-blue-500/20">
+          <img
+            src="/logo.png"
+            alt="rfpBRAIN AI logo"
+            width={40}
+            height={40}
+            className="h-full w-full object-contain"
+          />
         </div>
-        <h2 className="text-xl font-bold tracking-tight text-white">rfpBRAIN</h2>
+        <h2 className="text-xl font-bold tracking-tight text-white">rfpBRAIN AI</h2>
         <p className="mt-1 text-xs text-slate-400">
           Autonomous Proposal &amp; Security Questionnaire Assistant
         </p>
@@ -240,7 +246,7 @@ export function AuthCardContent({
         {mode === "signup" && (
           <div>
             <label
-              htmlFor="rfpbrain-auth-name"
+              htmlFor="rfpBRAIN AI-auth-name"
               className="mb-1.5 block text-xs font-medium text-slate-300"
             >
               Full Name
@@ -248,7 +254,7 @@ export function AuthCardContent({
             <div className="relative">
               <User className="absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-400" />
               <input
-                id="rfpbrain-auth-name"
+                id="rfpBRAIN AI-auth-name"
                 type="text"
                 required
                 value={name}
@@ -262,7 +268,7 @@ export function AuthCardContent({
 
         <div>
           <label
-            htmlFor="rfpbrain-auth-email"
+            htmlFor="rfpBRAIN AI-auth-email"
             className="mb-1.5 block text-xs font-medium text-slate-300"
           >
             Work Email
@@ -270,7 +276,7 @@ export function AuthCardContent({
           <div className="relative">
             <Mail className="absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-400" />
             <input
-              id="rfpbrain-auth-email"
+              id="rfpBRAIN AI-auth-email"
               type="email"
               required
               value={email}
@@ -283,7 +289,7 @@ export function AuthCardContent({
 
         <div>
           <label
-            htmlFor="rfpbrain-auth-password"
+            htmlFor="rfpBRAIN AI-auth-password"
             className="mb-1.5 block text-xs font-medium text-slate-300"
           >
             Password
@@ -291,7 +297,7 @@ export function AuthCardContent({
           <div className="relative">
             <Lock className="absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-400" />
             <input
-              id="rfpbrain-auth-password"
+              id="rfpBRAIN AI-auth-password"
               type={showPassword ? "text" : "password"}
               required
               value={password}
@@ -323,7 +329,7 @@ export function AuthCardContent({
               className="mt-0.5 h-4 w-4 shrink-0 rounded border-slate-600 accent-blue-600"
             />
             <span>
-              I consent to rfpBRAINprocessing my account and uploaded workspace
+              I consent to rfpBRAIN AIprocessing my account and uploaded workspace
               documents as described in the{" "}
               <a href="/privacy" target="_blank" rel="noopener noreferrer" className="text-blue-400 underline">
                 Privacy Notice (GDPR &amp; DPDP)

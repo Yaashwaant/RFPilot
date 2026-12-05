@@ -8,15 +8,15 @@ const FEATURES = [
   {
     title: "Your Excel comes back exactly as it went in",
     description:
-      "Draft directly inside your live workbook. Merged cells, formulas, conditional rules, and custom formatting stay intact on export.",
+      "You are always in control: choose which questions AI answers and in what sequence. Merged cells, formulas, conditional rules, and custom formatting stay intact on export.",
     icon: FileSpreadsheet,
-    tag: "Native .xlsx Fidelity",
+    tag: "Human-in-Control · .xlsx",
     span: "md:col-span-7",
   },
   {
     title: "Flags gaps instead of guessing",
     description:
-      "When your knowledge base lacks verified evidence, rfpBRAINflags NO_SOURCE so your SMEs review rather than ship an unverified claim.",
+      "When your knowledge base lacks verified evidence, rfpBRAIN AIflags NO_SOURCE so your SMEs review rather than ship an unverified claim.",
     icon: ShieldAlert,
     tag: "Gap Detection",
     span: "md:col-span-5",
@@ -24,7 +24,7 @@ const FEATURES = [
   {
     title: "Never misses a product code or ISO control",
     description:
-      "Combines conceptual meaning with exact keyword matching so compliance IDs, SKUs, and contract clauses are retrieved accurately.",
+      "AI retrieves from your company memory layer using both conceptual meaning and exact keyword matching so compliance IDs, SKUs, and clauses are cited accurately.",
     icon: SearchCode,
     tag: "Precision Retrieval",
     span: "md:col-span-5",

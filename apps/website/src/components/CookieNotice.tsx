@@ -4,7 +4,7 @@ import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { ShieldCheck } from "lucide-react";
 
-const NOTICE_KEY = "rfpbrain_privacy_notice_ack";
+const NOTICE_KEY = "rfpBRAIN AI_privacy_notice_ack";
 
 export function CookieNotice() {
   const [visible, setVisible] = useState(false);
@@ -30,7 +30,7 @@ export function CookieNotice() {
       <div className="flex items-start gap-3 text-xs text-zinc-300">
         <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-emerald-400" />
         <p>
-          rfpBRAINuses only strictly necessary session storage for sign-in—no
+          rfpBRAIN AIuses only strictly necessary session storage for sign-in—no
           ad trackers. See our{" "}
           <Link href="/privacy" className="text-white underline">
             Privacy Notice

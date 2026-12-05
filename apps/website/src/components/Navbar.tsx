@@ -31,9 +31,16 @@ export function Navbar({ session, onOpenAuth, onLaunchProduct }: NavbarProps) {
         <div className="flex items-center gap-8">
           <Link
             href="/"
-            className="text-xl font-extrabold tracking-tight text-white transition-opacity hover:opacity-85"
+            className="inline-flex items-center gap-3 text-xl font-extrabold tracking-tight text-white transition-opacity hover:opacity-85"
           >
-            rfpBRAIN
+            <img
+              src="/logo-white.png"
+              alt="rfpBRAIN AI logo"
+              width={44}
+              height={38}
+              className="h-10 w-auto object-contain"
+            />
+            <span>rfpBRAIN AI</span>
           </Link>
 
           <nav className="hidden items-center gap-6 md:flex" aria-label="Main navigation">

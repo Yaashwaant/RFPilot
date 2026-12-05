@@ -109,7 +109,7 @@ export default function PrivacySettingsPage() {
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = `rfpbrain-data-export.json`;
+      a.download = `rfpBRAIN AI-data-export.json`;
       a.click();
       URL.revokeObjectURL(url);
       setFeedback({ type: "ok", text: "Data export downloaded and logged." });
@@ -193,11 +193,10 @@ export default function PrivacySettingsPage() {
 
         {feedback && (
           <div
-            className={`flex items-center gap-2 rounded-xl border p-3.5 text-xs font-medium ${
-              feedback.type === "ok"
+            className={`flex items-center gap-2 rounded-xl border p-3.5 text-xs font-medium ${feedback.type === "ok"
                 ? "border-emerald-200 bg-emerald-50 text-emerald-800"
                 : "border-rose-200 bg-rose-50 text-rose-800"
-            }`}
+              }`}
           >
             {feedback.type === "ok" ? (
               <CheckCircle2 className="h-4 w-4 shrink-0" />

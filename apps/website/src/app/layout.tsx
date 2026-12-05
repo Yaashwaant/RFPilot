@@ -1,19 +1,29 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
-const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL || "https://rfpbrain.webbrixs.in";
+function resolveSiteUrl(): string {
+  const raw = (process.env.NEXT_PUBLIC_SITE_URL || "").trim();
+  if (!raw) return "https://rfpbrain.webbrixs.in";
+  const withProto = /^https?:\/\//i.test(raw) ? raw : `https://${raw}`;
+  try {
+    return new URL(withProto).toString().replace(/\/$/, "");
+  } catch {
+    return "https://rfpbrain.webbrixs.in";
+  }
+}
+
+const SITE_URL = resolveSiteUrl();
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "rfpBRAIN — Respond to RFPs in Minutes, Not Weeks",
-    template: "%s | rfpBRAIN",
+    default: "rfpBRAIN AI — Respond to RFPs in Minutes, Not Weeks",
+    template: "%s | rfpBRAIN AI",
   },
   description:
-    "rfpBRAIN reads raw Excel and PDF solicitations, retrieves cited answers from your company memory layer, and flags gaps instead of guessing.",
+    "rfpBRAIN AI reads raw Excel and PDF solicitations, retrieves cited answers from your company memory layer, and flags gaps instead of guessing.",
   keywords: [
-    "rfpBRAIN",
+    "rfpBRAIN AI",
     "AI RFP software",
     "Excel security questionnaire automation",
     "proposal assistant",
@@ -26,8 +36,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: SITE_URL,
-    siteName: "rfpBRAIN",
-    title: "rfpBRAIN — Respond to RFPs in Minutes, Not Weeks",
+    siteName: "rfpBRAIN AI",
+    title: "rfpBRAIN AI — Respond to RFPs in Minutes, Not Weeks",
     description:
       "Every answer is backed by a memory layer holding your company knowledge — citing past work and flagging gaps instead of guessing.",
     images: [
@@ -35,13 +45,13 @@ export const metadata: Metadata = {
         url: "/media/product-demo-poster.jpg",
         width: 1600,
         height: 894,
-        alt: "rfpBRAIN live in-situ Excel RFP workspace walkthrough",
+        alt: "rfpBRAIN AI live in-situ Excel RFP workspace walkthrough",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "rfpBRAIN — Respond to RFPs in Minutes, Not Weeks",
+    title: "rfpBRAIN AI — Respond to RFPs in Minutes, Not Weeks",
     description:
       "Draft compliance-checked RFP and security questionnaire responses from your company memory layer.",
     images: ["/media/product-demo-poster.jpg"],
@@ -51,7 +61,8 @@ export const metadata: Metadata = {
     follow: true,
   },
   icons: {
-    icon: "/icon.svg",
+    icon: "/icon.png",
+    apple: "/icon.png",
   },
   manifest: "/manifest.webmanifest",
 };
@@ -61,7 +72,7 @@ const STRUCTURED_DATA = {
   "@graph": [
     {
       "@type": "SoftwareApplication",
-      name: "rfpBRAIN",
+      name: "rfpBRAIN AI",
       applicationCategory: "BusinessApplication",
       operatingSystem: "Web",
       url: SITE_URL,
@@ -76,7 +87,7 @@ const STRUCTURED_DATA = {
     },
     {
       "@type": "Organization",
-      name: "rfpBRAIN",
+      name: "rfpBRAIN AI",
       url: SITE_URL,
       email: "privacy@webbrixs.in",
     },
@@ -85,10 +96,10 @@ const STRUCTURED_DATA = {
       mainEntity: [
         {
           "@type": "Question",
-          name: "Does rfpBRAIN make things up?",
+          name: "Does rfpBRAIN AI make things up?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "No. rfpBRAIN drafts only from your own past proposals, policies, and collateral, cites what each answer is built on, and triggers a NO_SOURCE gap flag where your record is thin.",
+            text: "No. rfpBRAIN AI drafts only from your own past proposals, policies, and collateral, cites what each answer is built on, and triggers a NO_SOURCE gap flag where your record is thin.",
           },
         },
         {

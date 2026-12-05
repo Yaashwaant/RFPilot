@@ -28,9 +28,9 @@ const STEPS = [
   {
     id: "draft",
     step: "03",
-    title: "Draft",
+    title: "AI Drafts from Memory",
     description:
-      "Grounded first responses are written from your own past proposals and content — never fabricated.",
+      "AI generates cited first responses directly from your company memory layer — never fabricated.",
     icon: Cpu,
     cellStatus: "Streaming SSE · 2 citations verified",
     draftText:
@@ -64,8 +64,8 @@ export function WorkflowPreview() {
             From a messy solicitation to a submission-ready draft.
           </h2>
           <p className="mt-3 text-base text-zinc-400">
-            One flow, from the moment the solicitation drops to the version your
-            SMEs approve.
+            You are always in control: select which questions AI answers and in
+            what sequence, keeping every formula and cell format intact.
           </p>
         </div>
 

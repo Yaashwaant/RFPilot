@@ -10,7 +10,7 @@ interface FaqSectionProps {
 const FAQS = [
   {
     q: "Does it make things up?",
-    a: "No — that is the core design goal. rfpBRAINdrafts only from your own past proposals, policies, and collateral, cites what each answer is built on, and triggers a NO_SOURCE gap flag where your record is thin instead of inventing experience.",
+    a: "No — that is the core design goal. rfpBRAIN AI's AI only generates answers from your company memory layer (past proposals, policies, and collateral), cites what each answer is built on, and triggers a NO_SOURCE gap flag where your record is thin instead of inventing experience.",
   },
   {
     q: "What happens to our data and past proposals?",
@@ -22,7 +22,7 @@ const FAQS = [
   },
   {
     q: "What kinds of solicitations does it handle?",
-    a: "rfpBRAINhandles Excel security questionnaires (SIG, CAIQ, custom vendor sheets), state & local government RFPs/ITBs/RFQs, disaster-recovery (FEMA, CDBG-DR) solicitations, and commercial RFIs while keeping formulas and formatting intact.",
+    a: "rfpBRAIN AIhandles Excel security questionnaires (SIG, CAIQ, custom vendor sheets), state & local government RFPs/ITBs/RFQs, disaster-recovery (FEMA, CDBG-DR) solicitations, and commercial RFIs while keeping formulas and formatting intact.",
   },
 ];
 
@@ -78,7 +78,7 @@ export function FaqSection({ onOpenAuth }: FaqSectionProps) {
           </h3>
           <p className="mx-auto mt-3 max-w-xl text-sm text-zinc-400">
             Upload one live or recent RFP or Excel questionnaire and watch
-            rfpBRAINextract requirements and draft cited answers in real time.
+            rfpBRAIN AIextract requirements and draft cited answers in real time.
           </p>
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
             <button

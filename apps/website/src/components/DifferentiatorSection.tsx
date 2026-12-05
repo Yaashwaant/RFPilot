@@ -20,7 +20,7 @@ export function DifferentiatorSection() {
             <p className="mt-4 text-sm leading-relaxed text-zinc-400 sm:text-base">
               The fear with AI is that it confidently makes something up — and one
               fabricated claim can sink a bid and your standing with the buyer.
-              rfpBRAINanswers strictly from your verified content or triggers a{" "}
+              rfpBRAIN AI&apos;s AI answers strictly from your company memory layer or triggers a{" "}
               <code className="rounded bg-white/10 px-1.5 py-0.5 font-mono text-xs text-amber-200">
                 NO_SOURCE
               </code>{" "}
