@@ -28,7 +28,7 @@ export function StandaloneAuthPage({ initialMode }: StandaloneAuthPageProps) {
           className="mb-6 inline-flex items-center gap-2 text-xs font-medium text-zinc-400 transition-colors hover:text-white"
         >
           <ArrowLeft className="h-3.5 w-3.5" />
-          <span>Back to rfpBUDDY</span>
+          <span>Back to rfpASTRA</span>
         </Link>
 
         <div className="rounded-3xl border border-slate-700/60 bg-[#0d111d]/95 p-8 shadow-2xl backdrop-blur-xl">

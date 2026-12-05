@@ -120,7 +120,7 @@ export function AuthCardContent({
           href={buildProductLaunchUrl(session)}
           className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-blue-600 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-blue-500/20 transition-all hover:bg-blue-500"
         >
-          <span>Open rfpBUDDY Workspace</span>
+          <span>Open rfpASTRA Workspace</span>
           <ArrowRight className="h-4 w-4" />
         </a>
 
@@ -145,7 +145,7 @@ export function AuthCardContent({
         <div className="mb-3 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-tr from-blue-600 to-indigo-600 text-white shadow-xl shadow-blue-500/20">
           <FileSpreadsheet className="h-6 w-6" />
         </div>
-        <h2 className="text-xl font-bold tracking-tight text-white">rfpBUDDY</h2>
+        <h2 className="text-xl font-bold tracking-tight text-white">rfpASTRA</h2>
         <p className="mt-1 text-xs text-slate-400">
           Autonomous Proposal &amp; Security Questionnaire Assistant
         </p>
@@ -236,7 +236,7 @@ export function AuthCardContent({
         {mode === "signup" && (
           <div>
             <label
-              htmlFor="rfpBUDDY-auth-name"
+              htmlFor="rfpASTRA-auth-name"
               className="mb-1.5 block text-xs font-medium text-slate-300"
             >
               Full Name
@@ -244,7 +244,7 @@ export function AuthCardContent({
             <div className="relative">
               <User className="absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-400" />
               <input
-                id="rfpBUDDY-auth-name"
+                id="rfpASTRA-auth-name"
                 type="text"
                 required
                 value={name}
@@ -258,7 +258,7 @@ export function AuthCardContent({
 
         <div>
           <label
-            htmlFor="rfpBUDDY-auth-email"
+            htmlFor="rfpASTRA-auth-email"
             className="mb-1.5 block text-xs font-medium text-slate-300"
           >
             Work Email
@@ -266,7 +266,7 @@ export function AuthCardContent({
           <div className="relative">
             <Mail className="absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-400" />
             <input
-              id="rfpBUDDY-auth-email"
+              id="rfpASTRA-auth-email"
               type="email"
               required
               value={email}
@@ -279,7 +279,7 @@ export function AuthCardContent({
 
         <div>
           <label
-            htmlFor="rfpBUDDY-auth-password"
+            htmlFor="rfpASTRA-auth-password"
             className="mb-1.5 block text-xs font-medium text-slate-300"
           >
             Password
@@ -287,7 +287,7 @@ export function AuthCardContent({
           <div className="relative">
             <Lock className="absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-400" />
             <input
-              id="rfpBUDDY-auth-password"
+              id="rfpASTRA-auth-password"
               type={showPassword ? "text" : "password"}
               required
               value={password}

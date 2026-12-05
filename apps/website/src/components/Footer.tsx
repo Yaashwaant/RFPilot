@@ -7,7 +7,7 @@ export function Footer() {
       <div className="mx-auto grid max-w-6xl gap-10 md:grid-cols-12">
         <div className="md:col-span-5">
           <span className="text-lg font-extrabold tracking-tight text-white">
-            rfpBUDDY
+            rfpASTRA
           </span>
           <p className="mt-2 max-w-sm text-xs leading-relaxed text-zinc-400">
             The AI proposal assistant built for proposal, security, and
@@ -15,7 +15,7 @@ export function Footer() {
             never fabricated.
           </p>
           <p className="mt-4 text-xs text-zinc-600">
-            © {new Date().getFullYear()} rfpBUDDY. All rights reserved.
+            © {new Date().getFullYear()} rfpASTRA. All rights reserved.
           </p>
         </div>
 

@@ -16,7 +16,7 @@ const FEATURES = [
   {
     title: "Flags gaps instead of guessing",
     description:
-      "When your knowledge base lacks verified evidence, rfpBUDDY flags NO_SOURCE so your SMEs review rather than ship an unverified claim.",
+      "When your knowledge base lacks verified evidence, rfpASTRA flags NO_SOURCE so your SMEs review rather than ship an unverified claim.",
     icon: ShieldAlert,
     tag: "Gap Detection",
     span: "md:col-span-5",

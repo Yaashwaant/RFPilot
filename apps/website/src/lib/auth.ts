@@ -16,7 +16,7 @@ export interface AuthSession {
   email: string;
 }
 
-const SESSION_KEY = "rfpBUDDY_website_session";
+const SESSION_KEY = "rfpASTRA_website_session";
 const TOKEN_KEY = "proposal_assistant_token";
 const USER_KEY = "proposal_assistant_user";
 
