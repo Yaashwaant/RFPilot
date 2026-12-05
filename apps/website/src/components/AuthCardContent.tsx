@@ -124,7 +124,7 @@ export function AuthCardContent({
           href={buildProductLaunchUrl(session)}
           className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-blue-600 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-blue-500/20 transition-all hover:bg-blue-500"
         >
-          <span>Open rfp brain Workspace</span>
+          <span>Open rfpBRAINWorkspace</span>
           <ArrowRight className="h-4 w-4" />
         </a>
 
@@ -149,7 +149,7 @@ export function AuthCardContent({
         <div className="mb-3 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-tr from-blue-600 to-indigo-600 text-white shadow-xl shadow-blue-500/20">
           <FileSpreadsheet className="h-6 w-6" />
         </div>
-        <h2 className="text-xl font-bold tracking-tight text-white">rfp brain</h2>
+        <h2 className="text-xl font-bold tracking-tight text-white">rfpBRAIN</h2>
         <p className="mt-1 text-xs text-slate-400">
           Autonomous Proposal &amp; Security Questionnaire Assistant
         </p>
@@ -164,8 +164,8 @@ export function AuthCardContent({
             setError(null);
           }}
           className={`flex-1 cursor-pointer rounded-lg py-2 text-xs font-semibold transition-all ${mode === "signin"
-              ? "bg-blue-600 text-white shadow-sm"
-              : "text-slate-400 hover:text-slate-200"
+            ? "bg-blue-600 text-white shadow-sm"
+            : "text-slate-400 hover:text-slate-200"
             }`}
         >
           Sign In
@@ -177,8 +177,8 @@ export function AuthCardContent({
             setError(null);
           }}
           className={`flex-1 cursor-pointer rounded-lg py-2 text-xs font-semibold transition-all ${mode === "signup"
-              ? "bg-blue-600 text-white shadow-sm"
-              : "text-slate-400 hover:text-slate-200"
+            ? "bg-blue-600 text-white shadow-sm"
+            : "text-slate-400 hover:text-slate-200"
             }`}
         >
           Create Account
@@ -240,7 +240,7 @@ export function AuthCardContent({
         {mode === "signup" && (
           <div>
             <label
-              htmlFor="rfp brain-auth-name"
+              htmlFor="rfpbrain-auth-name"
               className="mb-1.5 block text-xs font-medium text-slate-300"
             >
               Full Name
@@ -248,7 +248,7 @@ export function AuthCardContent({
             <div className="relative">
               <User className="absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-400" />
               <input
-                id="rfp brain-auth-name"
+                id="rfpbrain-auth-name"
                 type="text"
                 required
                 value={name}
@@ -262,7 +262,7 @@ export function AuthCardContent({
 
         <div>
           <label
-            htmlFor="rfp brain-auth-email"
+            htmlFor="rfpbrain-auth-email"
             className="mb-1.5 block text-xs font-medium text-slate-300"
           >
             Work Email
@@ -270,7 +270,7 @@ export function AuthCardContent({
           <div className="relative">
             <Mail className="absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-400" />
             <input
-              id="rfp brain-auth-email"
+              id="rfpbrain-auth-email"
               type="email"
               required
               value={email}
@@ -283,7 +283,7 @@ export function AuthCardContent({
 
         <div>
           <label
-            htmlFor="rfp brain-auth-password"
+            htmlFor="rfpbrain-auth-password"
             className="mb-1.5 block text-xs font-medium text-slate-300"
           >
             Password
@@ -291,7 +291,7 @@ export function AuthCardContent({
           <div className="relative">
             <Lock className="absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-400" />
             <input
-              id="rfp brain-auth-password"
+              id="rfpbrain-auth-password"
               type={showPassword ? "text" : "password"}
               required
               value={password}
@@ -323,7 +323,7 @@ export function AuthCardContent({
               className="mt-0.5 h-4 w-4 shrink-0 rounded border-slate-600 accent-blue-600"
             />
             <span>
-              I consent to rfp brain processing my account and uploaded workspace
+              I consent to rfpBRAINprocessing my account and uploaded workspace
               documents as described in the{" "}
               <a href="/privacy" target="_blank" rel="noopener noreferrer" className="text-blue-400 underline">
                 Privacy Notice (GDPR &amp; DPDP)

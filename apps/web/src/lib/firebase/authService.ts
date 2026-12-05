@@ -22,7 +22,7 @@ export interface AuthSession {
 }
 
 /**
- * Exchanges a Firebase user ID token for an rfp brain application session token.
+ * Exchanges a Firebase user ID token for an rfpBRAINapplication session token.
  */
 async function exchangeFirebaseToken(user: User): Promise<AuthSession> {
   const idToken = await user.getIdToken(true);

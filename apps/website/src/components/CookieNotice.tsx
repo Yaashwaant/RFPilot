@@ -30,7 +30,7 @@ export function CookieNotice() {
       <div className="flex items-start gap-3 text-xs text-zinc-300">
         <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-emerald-400" />
         <p>
-          rfp brain uses only strictly necessary session storage for sign-in—no
+          rfpBRAINuses only strictly necessary session storage for sign-in—no
           ad trackers. See our{" "}
           <Link href="/privacy" className="text-white underline">
             Privacy Notice

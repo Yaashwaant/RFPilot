@@ -1,58 +1,22 @@
 "use client";
 
 import React, { useState, useRef, useEffect } from "react";
-import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import {
-  ArrowUp,
-  FileSpreadsheet,
-  ShieldCheck,
   Sparkles,
-  BookOpen,
   ArrowRight,
-  CheckCircle2,
   Play,
   Pause,
   Maximize2,
 } from "lucide-react";
+import { ApproachComparison } from "@/components/ApproachSection";
 
 interface HeroSectionProps {
   onOpenAuth: (mode: "login" | "signup") => void;
   onQuickDemo: () => void;
 }
 
-const SAMPLE_PROMPTS = [
-  {
-    id: "encryption",
-    label: "Encryption & Security",
-    icon: ShieldCheck,
-    question: "Describe your encryption at rest and tenant isolation posture.",
-    answer:
-      "Uploaded RFP workbooks and workspace indexes are encrypted at rest using AES-256 and in transit via TLS 1.3. Each customer workspace is tenant-isolated, with SOC 2 Type II attestation in progress.",
-    source: "Security_Architecture_Brief.pdf · Page 4 · 98% match",
-  },
-  {
-    id: "excel",
-    label: "Excel Fidelity",
-    icon: FileSpreadsheet,
-    question: "How does rfp brain preserve formulas and merged cells in .xlsx files?",
-    answer:
-      "Answers are written directly inside the live spreadsheet editor. Existing formulas, conditional formatting, row heights, and merged cell ranges remain intact when you export.",
-    source: "Product_Capabilities_Guide.pdf · Section 2 · 96% match",
-  },
-  {
-    id: "rag",
-    label: "Gap Detection",
-    icon: BookOpen,
-    question: "What happens if our knowledge base lacks an answer to an RFP question?",
-    answer:
-      "If retrieval falls below the relevance threshold, rfp brain triggers a NO_SOURCE gap flag instead of guessing—routing the cell to your SME for review.",
-    source: "Verification_Workflow_Guide.pdf · Page 3 · 99% match",
-  },
-];
-
 export function HeroSection({ onOpenAuth, onQuickDemo }: HeroSectionProps) {
-  const [prompt, setPrompt] = useState("");
-  const [activeSample, setActiveSample] = useState<(typeof SAMPLE_PROMPTS)[number] | null>(null);
   const shouldReduceMotion = useReducedMotion();
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const [isPlaying, setIsPlaying] = useState(!shouldReduceMotion);
@@ -86,43 +50,20 @@ export function HeroSection({ onOpenAuth, onQuickDemo }: HeroSectionProps) {
     }
   };
 
-  const handleRunPrompt = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!prompt.trim()) {
-      setActiveSample(SAMPLE_PROMPTS[0]);
-      setPrompt(SAMPLE_PROMPTS[0].question);
-      return;
-    }
-    const lower = prompt.toLowerCase();
-    const matched =
-      SAMPLE_PROMPTS.find(
-        (s) =>
-          lower.includes("excel") || lower.includes("formula")
-            ? s.id === "excel"
-            : lower.includes("gap") || lower.includes("lack")
-              ? s.id === "rag"
-              : s.id === "encryption"
-      ) || SAMPLE_PROMPTS[0];
-    setActiveSample(matched);
-  };
-
   return (
     <section id="product" className="relative z-10 px-4 pt-10 pb-20 sm:px-6 sm:pt-16 sm:pb-28">
-      <div className="mx-auto max-w-5xl">
-        {/* Floating Dark Canvas Frame inspired by the attached design */}
+      <div className="mx-auto max-w-6xl">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-          className="relative overflow-hidden rounded-[28px] border border-white/[0.1] bg-[#07070a]/90 px-6 py-14 shadow-[0_32px_120px_rgba(0,0,0,0.85)] backdrop-blur-2xl sm:px-12 sm:py-20"
+          className="relative py-8 sm:py-12"
         >
-          {/* Subtle internal top-edge highlight */}
-          <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/20 to-transparent" />
 
           <div className="mx-auto flex max-w-2xl flex-col items-center text-center">
             {/* Live Pill Badge */}
             <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-white/[0.12] bg-white/[0.04] px-4 py-1.5 text-xs font-medium text-zinc-300">
-              <span className="font-semibold text-[#60a5fa]">rfp brain</span>
+              <span className="font-semibold text-[#60a5fa]">rfpBRAIN</span>
               <span>For proposal, security &amp; government responders</span>
             </div>
 
@@ -135,94 +76,6 @@ export function HeroSection({ onOpenAuth, onQuickDemo }: HeroSectionProps) {
             <p className="mt-5 max-w-xl text-base leading-relaxed text-zinc-400 sm:text-lg">
               Every answer is backed by a memory layer holding your company
               knowledge.
-            </p>
-
-            {/* Signature Interactive Prompt Box */}
-            <form
-              onSubmit={handleRunPrompt}
-              className="mt-9 w-full rounded-2xl border border-white/[0.12] bg-[#0d0d12]/95 p-4 text-left shadow-[0_20px_60px_rgba(0,0,0,0.65)] transition-colors focus-within:border-white/25"
-            >
-              <textarea
-                rows={2}
-                value={prompt}
-                onChange={(e) => setPrompt(e.target.value)}
-                placeholder="Ask an RFP question to test grounded citation..."
-                aria-label="Test an RFP question"
-                className="w-full resize-none bg-transparent text-sm text-white placeholder-zinc-500 focus:outline-none sm:text-base"
-              />
-
-              <div className="mt-3 flex flex-wrap items-center justify-between gap-3 border-t border-white/[0.07] pt-3">
-                {/* Left Feature / Sample Chips */}
-                <div className="flex flex-wrap items-center gap-2">
-                  {SAMPLE_PROMPTS.map((sample) => {
-                    const Icon = sample.icon;
-                    const isSelected = activeSample?.id === sample.id;
-                    return (
-                      <button
-                        key={sample.id}
-                        type="button"
-                        onClick={() => {
-                          setPrompt(sample.question);
-                          setActiveSample(sample);
-                        }}
-                        className={`inline-flex cursor-pointer items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition-all duration-150 ${isSelected
-                            ? "border-[#f08a4b]/60 bg-[#f08a4b]/15 text-amber-200"
-                            : "border-white/[0.1] bg-white/[0.03] text-zinc-300 hover:border-white/20 hover:text-white"
-                          }`}
-                      >
-                        <Icon className="h-3.5 w-3.5" />
-                        <span>{sample.label}</span>
-                      </button>
-                    );
-                  })}
-                </div>
-
-                {/* Right Engine Tag + Submit */}
-                <div className="flex items-center gap-2">
-                  <span className="hidden rounded-lg border border-white/[0.1] bg-white/[0.03] px-2.5 py-1.5 font-mono text-[11px] text-zinc-400 sm:inline-flex">
-                    Source-Cited Drafts
-                  </span>
-                  <button
-                    type="submit"
-                    aria-label="Run sample RFP query"
-                    className="inline-flex h-8 w-8 cursor-pointer items-center justify-center rounded-lg bg-white text-[#050507] transition-transform duration-150 hover:scale-105 hover:bg-zinc-200"
-                  >
-                    <ArrowUp className="h-4 w-4" />
-                  </button>
-                </div>
-              </div>
-            </form>
-
-            {/* Live Simulated Grounded Response */}
-            <AnimatePresence mode="wait">
-              {activeSample && (
-                <motion.div
-                  key={activeSample.id}
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: -6 }}
-                  transition={{ duration: 0.25 }}
-                  className="mt-4 w-full rounded-xl border border-emerald-500/20 bg-emerald-950/20 p-4 text-left"
-                >
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-300">
-                      <CheckCircle2 className="h-3.5 w-3.5" />
-                      Grounded Draft Ready
-                    </span>
-                    <span className="font-mono text-[11px] text-zinc-400">
-                      {activeSample.source}
-                    </span>
-                  </div>
-                  <p className="mt-2 text-xs leading-relaxed text-zinc-200 sm:text-sm">
-                    {activeSample.answer}
-                  </p>
-                </motion.div>
-              )}
-            </AnimatePresence>
-
-            {/* Helper Caption + Trust Pillars */}
-            <p className="mt-4 text-xs text-zinc-500">
-              Free pilot · Every answer cites its source or flags a gap · Your Excel stays intact · Your data stays yours
             </p>
 
             {/* Primary & Secondary Action Row */}
@@ -244,6 +97,16 @@ export function HeroSection({ onOpenAuth, onQuickDemo }: HeroSectionProps) {
                 <span>Sign in to Demo Workspace</span>
               </button>
             </div>
+
+            {/* Trust Pillars */}
+            <p className="mt-4 text-xs text-zinc-500">
+              Free pilot · Every answer cites its source or flags a gap · Your Excel stays intact · Your data stays yours
+            </p>
+          </div>
+
+          {/* Generous spacing, then Sequential vs. Parallel Animation */}
+          <div className="mt-14">
+            <ApproachComparison />
           </div>
 
           {/* Product Animation Video Showcase */}
@@ -267,7 +130,7 @@ export function HeroSection({ onOpenAuth, onQuickDemo }: HeroSectionProps) {
                   <span className="h-2.5 w-2.5 rounded-full bg-amber-400/80" />
                   <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/80" />
                   <span className="ml-2 font-mono text-[11px] text-zinc-400">
-                    rfp brain — Live In-Situ Walkthrough
+                    rfpBRAIN— Live In-Situ Walkthrough
                   </span>
                 </div>
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.04] px-2.5 py-0.5 font-mono text-[10px] text-zinc-300">
@@ -286,7 +149,7 @@ export function HeroSection({ onOpenAuth, onQuickDemo }: HeroSectionProps) {
                   muted
                   playsInline
                   preload="metadata"
-                  aria-label="rfp brain live product walkthrough animation"
+                  aria-label="rfpBRAINlive product walkthrough animation"
                   className="h-full w-full object-cover"
                 />
 

@@ -10,7 +10,7 @@ class Settings(BaseSettings):
     """Application configuration loaded from environment variables."""
 
     # ─── Application ───────────────────────────────────
-    APP_NAME: str = "rfp brain"
+    APP_NAME: str = "rfpBRAIN"
     ENVIRONMENT: str = "development"
     DEBUG: bool = True
     CORS_ORIGINS: str = "http://localhost:3000,http://localhost:3001,http://localhost:8080,https://rfpastra.webbrixs.in,https://rfpcopilot.webbrixs.in,https://rfpbrain.webbrixs.in"

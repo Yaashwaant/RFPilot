@@ -1,5 +1,5 @@
 """
-rfp brain – Compliance Router (SOC 2 Controls, GDPR Art. 15–20, India DPDP Act 2023)
+rfpBRAIN– Compliance Router (SOC 2 Controls, GDPR Art. 15–20, India DPDP Act 2023)
 Provides Data Subject / Data Principal rights:
 - Consent recording & withdrawal
 - Profile correction
