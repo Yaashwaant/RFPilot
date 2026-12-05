@@ -3,6 +3,7 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   /* config options here */
   output: "standalone",
+  assetPrefix: process.env.WEB_ASSET_PREFIX || undefined,
   cacheComponents: true,
   partialPrefetching: true,
   async rewrites() {

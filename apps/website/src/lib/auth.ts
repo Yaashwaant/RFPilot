@@ -21,15 +21,19 @@ const TOKEN_KEY = "proposal_assistant_token";
 const USER_KEY = "proposal_assistant_user";
 
 export const PRODUCT_APP_URL =
-  process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000";
+  process.env.NEXT_PUBLIC_APP_URL ??
+  (typeof window !== "undefined" && window.location.port === "3001"
+    ? "http://localhost:3000"
+    : "");
 
 export function buildProductLaunchUrl(session: AuthSession | null): string {
-  if (!session) return `${PRODUCT_APP_URL}/projects`;
+  const base = PRODUCT_APP_URL;
+  if (!session) return `${base}/projects`;
   const params = new URLSearchParams({
     token: session.accessToken,
     user: JSON.stringify(session),
   });
-  return `${PRODUCT_APP_URL}/projects#${params.toString()}`;
+  return `${base}/projects#${params.toString()}`;
 }
 
 function saveSession(data: {
@@ -50,6 +54,7 @@ function saveSession(data: {
     localStorage.setItem(SESSION_KEY, JSON.stringify(session));
     localStorage.setItem(TOKEN_KEY, session.accessToken);
     localStorage.setItem(USER_KEY, JSON.stringify(session));
+    document.cookie = `proposal_assistant_token=${encodeURIComponent(session.accessToken)}; path=/; max-age=2592000; SameSite=Lax`;
   }
   return session;
 }
@@ -69,6 +74,8 @@ export function clearStoredSession(): void {
   localStorage.removeItem(SESSION_KEY);
   localStorage.removeItem(TOKEN_KEY);
   localStorage.removeItem(USER_KEY);
+  document.cookie =
+    "proposal_assistant_token=; path=/; max-age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT";
 }
 
 async function exchangeFirebaseToken(user: User): Promise<AuthSession> {

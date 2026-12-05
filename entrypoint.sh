@@ -2,7 +2,7 @@
 set -e
 
 echo "===================================================="
-echo "🚀 Starting rfpBUDDY (Proposal Assistant) Full-Stack"
+echo "🚀 Starting RFPilot Full-Stack (Website + App + API)"
 echo "   Node.js: $(node -v)"
 echo "   Python:  $(python3 --version)"
 echo "===================================================="
@@ -11,7 +11,7 @@ echo "===================================================="
 mkdir -p /tmp/rfpBUDDY_data/uploads
 chmod -R 777 /tmp/rfpBUDDY_data
 
-# Function to run FastAPI under an auto-restarting supervisor
+# 1. Launch FastAPI supervisor in the background on 127.0.0.1:8000
 start_fastapi() {
     cd /app/backend
     export PYTHONPATH="/app/backend:${PYTHONPATH:-}"
@@ -24,7 +24,6 @@ start_fastapi() {
     done
 }
 
-# Launch FastAPI supervisor in the background
 start_fastapi &
 FASTAPI_PID=$!
 
@@ -40,19 +39,22 @@ for i in $(seq 1 30); do
 done
 
 if [ "$READY" -eq 0 ]; then
-    echo "⚠️ Warning: FastAPI health check did not respond in 30s. Diagnostic check:" >&2
-    curl -v http://127.0.0.1:8000/api/health 2>&1 || true
+    echo "⚠️ Warning: FastAPI health check did not respond in 30s." >&2
 fi
 
-echo "🌐 Starting Next.js Frontend on 0.0.0.0:${PORT:-3000}..."
-cd /app/frontend
+# 2. Launch Product App (apps/web) internally on 127.0.0.1:3002
+echo "🧩 Starting Product App (apps/web) on 127.0.0.1:3002..."
+PORT=3002 HOSTNAME=127.0.0.1 node /app/web-app/server.js &
+WEB_PID=$!
+
+# 3. Launch Landing & Auth Website (apps/website) publicly on 0.0.0.0:${PORT:-3000}
+echo "🌐 Starting Landing Website (apps/website) on 0.0.0.0:${PORT:-3000}..."
+cd /app/website
 export PORT="${PORT:-3000}"
 export HOSTNAME="0.0.0.0"
 
-# Forward termination signals to background FastAPI
-trap "kill -TERM $FASTAPI_PID 2>/dev/null || true; exit 0" INT TERM
+trap "kill -TERM $FASTAPI_PID $WEB_PID 2>/dev/null || true; exit 0" INT TERM
 
-# If custom command was passed to container, run it; otherwise start standalone Next.js server
 if [ $# -gt 0 ] && [ "$1" != "/app/entrypoint.sh" ]; then
     echo "Executing custom container command: $@"
     exec "$@"
